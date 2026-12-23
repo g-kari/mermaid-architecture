@@ -12,8 +12,8 @@ importers:
         specifier: workspace:*
         version: link:packages/terraform-generator
       hono:
-        specifier: ^4.7.0
-        version: 4.13.24
+        specifier: ^5.0.0
+        version: 5.0.4
       lib0:
         specifier: ^0.2.117
         version: 0.2.120
@@ -1259,6 +1259,10 @@ packages:
   hono@4.13.24:
     resolution: {integrity: sha512-p981GJXImXdtToFBi2P9SiopUeDDqGiFYj/J29F0bNw9QiiTS/pyU5MwA2VhJCOdg0BD9rCamVrxVSv23PxPeg==}
     engines: {node: '>=16.9.0'}
+
+  hono@5.0.4:
+    resolution: {integrity: sha512-W/f29eDpgufXaNC7fciTRv5kWzK8clsJ5a6iK2qqqFA/z+t+Px7XkzV57TTwwOPLZEi2eCzYBEePyJ/vHQQ4nQ==}
+    engines: {node: '>=22.12.0'}
 
   http-errors@2.0.1:
     resolution: {integrity: sha512-4FbRdAX+bSdmo4AUFuS0WNiPz8NgFt+r8ThgNWmlrjQjt1Q7ZR9+zTlce2859x4KSXrwIsaeTqDoKQmtP8pLmQ==}
@@ -2779,6 +2783,8 @@ snapshots:
       function-bind: 1.1.2
 
   hono@4.13.24: {}
+
+  hono@5.0.4: {}
 
   http-errors@2.0.1:
     dependencies:
